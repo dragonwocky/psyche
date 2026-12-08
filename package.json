@@ -8,6 +8,9 @@
     "type": "git",
     "url": "git+https://github.com/dragonwocky/psyche"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "exports": {
     ".": {
