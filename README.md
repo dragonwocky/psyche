@@ -54,11 +54,11 @@ name matching outranks the body, as `authors` does, whatever `name`'s tier.
 Matching runs in psyche's own worker, which the store starts the first time search is used, and
 which fetches the index then. Vite, and other bundlers that find a worker by
 `new Worker(new URL("…", import.meta.url))`, bundle it from psyche for you. Otherwise, bundle
-`psyche/worker` yourself and pass its url as `worker`:
+`@dragonwocky/psyche/worker` yourself and pass its url as `worker`:
 
 ```ts
 // search.worker.ts, e.g. for esbuild
-import "psyche/worker";
+import "@dragonwocky/psyche/worker";
 ```
 
 For a small index, the store can match on the page instead: pass `worker: false`. The matching is
@@ -72,7 +72,7 @@ is its best value's match (0 to 1) plus its field's tier, see [matching](#matchi
 
 ```ts
 // search.ts, shared by your components
-import { createSearch } from "psyche";
+import { createSearch } from "@dragonwocky/psyche";
 
 const search = createSearch<Page>({
   index: "/search.json", // relative to the page
@@ -150,7 +150,7 @@ psyche adds nothing to the document: its keyboard shortcuts are yours to bind, e
 [`isShortcut`](#keys):
 
 ```ts
-import { isShortcut, platformModifier } from "psyche";
+import { isShortcut, platformModifier } from "@dragonwocky/psyche";
 
 document.addEventListener("keydown", (event) => {
   const { open, selected } = search.getState();
@@ -202,7 +202,7 @@ psyche has no framework adapters: subscribe to the store from your framework's o
 for example:
 
 ```tsx
-import { highlight, rangesOf, type Result, type State, type Store } from "psyche";
+import { highlight, rangesOf, type Result, type State, type Store } from "@dragonwocky/psyche";
 import { type Accessor, createEffect, For, onCleanup, onMount } from "solid-js";
 import { createStore } from "solid-js/store";
 import { isServer } from "solid-js/web";
@@ -253,7 +253,7 @@ the element it links to. Other array items, like tags, are left to your componen
 store's `page`:
 
 ```ts
-import { highlightPage } from "psyche";
+import { highlightPage } from "@dragonwocky/psyche";
 
 let located: unknown,
   removePage = () => {};

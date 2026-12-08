@@ -1,4 +1,4 @@
-import { createSearch, type State, type Store } from "psyche";
+import { createSearch, type State, type Store } from "@dragonwocky/psyche";
 import { type Accessor, onCleanup } from "solid-js";
 import { createStore } from "solid-js/store";
 import { isServer } from "solid-js/web";

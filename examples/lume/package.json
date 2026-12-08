@@ -7,8 +7,8 @@
     "serve": "lume build --serve"
   },
   "dependencies": {
+    "@dragonwocky/psyche": "link:../..",
     "@lumeland/lume": "4.0.0-beta-8",
-    "@lumeland/plugin-esbuild": "1.0.0-beta-8",
-    "psyche": "link:../.."
+    "@lumeland/plugin-esbuild": "1.0.0-beta-8"
   }
 }

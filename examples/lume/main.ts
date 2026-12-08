@@ -6,7 +6,7 @@ import {
   platformModifier,
   rangesOf,
   type Result,
-} from "psyche";
+} from "@dragonwocky/psyche";
 
 // the site's index records (see search.json.page.ts), and their fields by tier
 type Page = { title: string; body: string; section?: string };

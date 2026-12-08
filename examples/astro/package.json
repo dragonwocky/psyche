@@ -8,8 +8,8 @@
   },
   "dependencies": {
     "@astrojs/solid-js": "^7.1.1",
+    "@dragonwocky/psyche": "link:../..",
     "astro": "^7.4.2",
-    "psyche": "link:../..",
     "solid-js": "^1.9.17"
   }
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.0 (2026-12-08)
+
+Publish to npm as `@dragonwocky/psyche`.
+
 ## v1.2.1 (2026-11-23)
 
 ### Fixed

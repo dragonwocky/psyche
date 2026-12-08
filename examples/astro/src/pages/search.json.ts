@@ -1,4 +1,4 @@
-import type { Linked } from "psyche";
+import type { Linked } from "@dragonwocky/psyche";
 
 import { posts } from "../posts";
 import type { Page } from "../search";

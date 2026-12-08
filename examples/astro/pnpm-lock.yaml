@@ -11,12 +11,12 @@ importers:
       '@astrojs/solid-js':
         specifier: ^7.1.1
         version: 7.1.1(solid-js@1.9.17)(yaml@2.9.1)
+      '@dragonwocky/psyche':
+        specifier: link:../..
+        version: link:../..
       astro:
         specifier: ^7.4.2
         version: 7.4.2(yaml@2.9.1)
-      psyche:
-        specifier: link:../..
-        version: link:../..
       solid-js:
         specifier: ^1.9.17
         version: 1.9.17

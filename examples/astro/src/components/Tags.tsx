@@ -1,4 +1,4 @@
-import { highlight, match, rangesOf } from "psyche";
+import { highlight, match, rangesOf } from "@dragonwocky/psyche";
 import { createEffect, For, onCleanup } from "solid-js";
 
 import { search, useSearch } from "../search";

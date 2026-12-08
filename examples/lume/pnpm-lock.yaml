@@ -8,15 +8,15 @@ importers:
 
   .:
     dependencies:
+      '@dragonwocky/psyche':
+        specifier: link:../..
+        version: link:../..
       '@lumeland/lume':
         specifier: 4.0.0-beta-8
         version: 4.0.0-beta-8(@lumeland/cms@1.0.0)
       '@lumeland/plugin-esbuild':
         specifier: 1.0.0-beta-8
         version: 1.0.0-beta-8(@lumeland/core@1.0.0-beta-8)
-      psyche:
-        specifier: link:../..
-        version: link:../..
 
 packages:
 

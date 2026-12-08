@@ -5,7 +5,7 @@ import {
   platformModifier,
   rangesOf,
   type State,
-} from "psyche";
+} from "@dragonwocky/psyche";
 import { createEffect, For, onCleanup, onMount, Show } from "solid-js";
 
 import { type Page, search, useSearch } from "../search";
